@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complejo Deportivo Rávena-Toscana: TU Barrio, TU Proyecto</title>
+    <meta name="description"
+        content="Presentación del complejo deportivo para el barrio con instalaciones de fútbol, pádel, wellness y más. Participa en nuestra encuesta vecinal.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Iconos FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="home">
+        <!-- TODO: Sustituye esta imagen de Unsplash por tu render aéreo 45º principal MODELO1ROTATE.jpg -->
+        <div class="hero-bg"
+            style="background-image: url('https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=80&w=1935&auto=format&fit=crop');">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="bounce-in">Complejo Deportivo Rávena-Toscana</h1>
+            <p class="fade-in">TU Barrio, TU Proyecto</p>
+            <a href="#cta" class="btn btn-primary fade-in delay-1">¡Participa en la encuesta del barrio!</a>
+        </div>
+        <a href="#features" class="scroll-down"><i class="fa-solid fa-chevron-down"></i></a>
+    </header>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Instalaciones Premium para Todos</h2>
+            <div class="grid features-grid">
+                <div class="feature-card">
+                    <div class="icon-wrap"><i class="fa-solid fa-futbol"></i></div>
+                    <h3>Campos de Fútbol</h3>
+                    <ul>
+                        <li>Césped artificial de última generación</li>
+                        <li>Iluminación LED profesional</li>
+                        <!-- TODO: Actualiza con las medidas exactas de tu cuaderno -->
+                        <li>Medidas reglamentarias FIFA</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrap"><i class="fa-solid fa-table-tennis-paddle-ball"></i></div>
+                    <h3>Pistas de Pádel</h3>
+                    <ul>
+                        <li>Cristal panorámico estructural</li>
+                        <li>Suelo oficial World Padel Tour</li>
+                        <!-- TODO: Actualiza con el número de pistas de tu cuaderno -->
+                        <li>Climatización en pistas indoor</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrap"><i class="fa-solid fa-spa"></i></div>
+                    <h3>Área Wellness & Gym</h3>
+                    <ul>
+                        <li>Maquinaria de última tecnología</li>
+                        <li>Zonas de recuperación muscular (frío/calor)</li>
+                        <li>Estudios para clases dirigidas</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrap"><i class="fa-solid fa-mug-hot"></i></div>
+                    <h3>Sports Café</h3>
+                    <ul>
+                        <li>Terraza panorámica 360º</li>
+                        <li>Menú orientado a nutrición deportiva</li>
+                        <li>Zona de coworking premium y vecinal</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LAYOUT / FASES SECTION -->
+    <section id="layout" class="section">
+        <div class="container">
+            <h2 class="section-title">Masterplan y Distribución</h2>
+            <p class="section-subtitle">Explora el layout interactivo de nuestras futuras instalaciones.</p>
+
+            <div class="interactive-map-container" id="map-container">
+                <!-- TODO: Sustituye esta imagen genérica por el plano base exportado (.jpg/.png) de tu cuaderno -->
+                <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=1774&auto=format&fit=crop"
+                    alt="Plano topográfico del Complejo" class="map-image" loading="lazy">
+
+                <!-- Puntos interactivos. Ajusta top y left con porcentajes relativos a tu imagen real -->
+                <div class="map-hotspot" style="top: 30%; left: 45%;"
+                    data-tooltip="Zona de Pádel: Pistas panorámicas indoor y outdoor">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+                <div class="map-hotspot" style="top: 60%; left: 25%;"
+                    data-tooltip="Campo Principal de Fútbol con graderío">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+                <div class="map-hotspot" style="top: 50%; left: 70%;"
+                    data-tooltip="Edificio Central: Recepción, Wellness, Gym y Sports Café">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+                <div class="map-hotspot" style="top: 85%; left: 80%;"
+                    data-tooltip="Parking Subterráneo y en Superficie">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <div id="tooltip" class="tooltip"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLAN PARTICIPATIVO SECTION (Antes Business Model) -->
+    <section id="business" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Plan Participativo</h2>
+            <p class="section-subtitle">Cronograma Participativo y lo que el barrio necesita.</p>
+
+            <div class="chart-wrapper">
+                <canvas id="revenueChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="section-title">Galería de Renders</h2>
+            <div class="grid gallery-grid">
+                <!-- TODO: Sustituye todas estas imágenes de Unsplash por tus renders 3D (estatua, terraza, etc.) -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1518605368461-1ee7e54cc168?w=800&auto=format&fit=crop"
+                        alt="Pista de atletismo / Exterior" loading="lazy">
+                    <div class="gallery-overlay">Acceso Principal</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558913926-27a37466dd26?w=800&auto=format&fit=crop"
+                        alt="Pista de Pádel / Tenis" loading="lazy">
+                    <div class="gallery-overlay">Pistas Panorámicas</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&auto=format&fit=crop"
+                        alt="Gimnasio Interior" loading="lazy">
+                    <div class="gallery-overlay">Área Wellness</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&auto=format&fit=crop"
+                        alt="Terraza Café" loading="lazy">
+                    <div class="gallery-overlay">Sports Café</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section id="cta" class="section cta-section">
+        <div class="container text-center">
+            <h2>¡Tu opinión construye este proyecto!</h2>
+            <p style="font-size: 1.1rem; max-width: 800px; margin: 0 auto 30px auto; line-height: 1.8;">
+                Queremos que el Complejo Deportivo Rávena–Toscana sea exactamente lo que el barrio necesita. Ya hemos
+                proyectado un campo de fútbol de última generación y pistas de pádel, pero <strong>TU VOZ ES
+                    CLAVE</strong> para definir el futuro de nuestras instalaciones.
+            </p>
+            <!-- Enlace directo al Google Forms proporcionado -->
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSexbgmemXZbub84_rtOxcT_l7pXT8fyT8vUUVKV8AiJRUWsoQ/viewform?usp=sharing&ouid=102793999783557912817"
+                target="_blank" class="btn btn-secondary btn-large">PARTICIPA EN LA ENCUESTA AQUÍ <i
+                    class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3><span style="color: #CB3524;">Complejo</span> <span style="color: #272E61;">Rávena-Toscana</span>
+                </h3>
+                <p>Un proyecto por y para el barrio.</p>
+                <div class="institutional-logos"
+                    style="margin-top: 20px; display: flex; gap: 15px; align-items: center; color: #fff;">
+                    <!-- TODO: Reemplaza con los logos reales (img src) del Ayuntamiento y Federación -->
+                    <div
+                        style="background: rgba(255,255,255,0.1); padding: 10px; border-radius: 8px; font-size: 0.8rem; border: 1px solid rgba(255,255,255,0.2);">
+                        <i class="fa-solid fa-landmark"></i> Ayuntamiento de Madrid (Apoyo Institucional)
+                    </div>
+                    <div
+                        style="background: rgba(255,255,255,0.1); padding: 10px; border-radius: 8px; font-size: 0.8rem; border: 1px solid rgba(255,255,255,0.2);">
+                        <i class="fa-solid fa-trophy"></i> Federación Fútbol Madrid
+                    </div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#features">Instalaciones</a></li>
+                    <li><a href="#layout">Masterplan</a></li>
+                    <li><a href="#business">Participación</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto Vecinal</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Comunidad de Madrid, Barrio Rávena-Toscana</p>
+                <p><i class="fa-solid fa-envelope"></i> participacion@ravenatoscana.es</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Proyecto Complejo Deportivo Rávena-Toscana. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
